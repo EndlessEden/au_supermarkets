@@ -4,8 +4,8 @@
 _Seamlessly integrate Coles and Woolworths order tracking into your smart home._
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg?style=for-the-badge)](https://github.com/hacs/integration)
-![platform](https://img.shields.io/badge/platform-Home_Assistant-black.svg?style=for-the-badge)
-![license](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)
+[![platform](https://img.shields.io/badge/platform-Home_Assistant-black.svg?style=for-the-badge)](https://homeassistant.org)
+[![License: GPL v3](https://img.shields.io/badge/license-GPL3-green.svg?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
 
 ---
 
